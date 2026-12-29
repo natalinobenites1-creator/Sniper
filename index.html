@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+  <meta name="theme-color" content="#090d12">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>SNIPER X1 ELITE</title>
+  <link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+  <div id="loading">CARREGANDO SNIPER X1 ELITE...</div>
+  <header class="topbar">
+    <div class="brand"><span class="mark">X1</span><span>SNIPER <b>ELITE</b></span></div>
+    <div class="status"><span class="dot"></span> TREINAMENTO</div>
+  </header>
+
+  <main id="game">
+    <div id="hud">
+      <div class="hud-card"><small>ALVOS</small><strong id="score">0 / 5</strong></div>
+      <div class="hud-card right"><small>MUNIÇÃO</small><strong id="ammo">05 / 05</strong></div>
+    </div>
+    <div id="crosshair"><i></i><i></i><i></i><i></i><b></b></div>
+    <div id="message">TOQUE NOS ALVOS PARA TREINAR</div>
+    <div id="controls">
+      <button id="reload" class="control secondary">↻<small>RECARREGAR</small></button>
+      <button id="fire" class="control fire">DISPARAR</button>
+    </div>
+    <div id="look-hint">ARRASTE A TELA PARA OLHAR AO REDOR</div>
+    <div id="result" class="hidden">
+      <div class="result-panel">
+        <div class="eyebrow">TREINAMENTO CONCLUÍDO</div>
+        <h1>MISSÃO<br><em>COMPLETA</em></h1>
+        <p>Você acertou todos os alvos.</p>
+        <button id="again">JOGAR NOVAMENTE</button>
+      </div>
+    </div>
+  </main>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
